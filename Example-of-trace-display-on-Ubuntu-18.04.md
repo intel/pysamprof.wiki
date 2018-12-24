@@ -101,7 +101,9 @@ vagrant@ubuntu-bionic:~/example/scripts$ tree .. -I IntelSEAPI
 
 6 directories, 9 files
 ```
-Now, you can see result in Chrome:
+Now, you can see result in Chrome:  
 
-In the address bar of chrome write: `chrome://tracing/`
+In the address bar of chrome write: `chrome://tracing/`  
 Click the button `Load` and specify the path to `trace.trace.pprof-0.json` folder
+
+[![Full screen picture](https://raw.githubusercontent.com/wiki/intel-go/pysamprof/trace_example.PNG)](https://raw.githubusercontent.com/wiki/intel-go/pysamprof/trace_example.PNG)
