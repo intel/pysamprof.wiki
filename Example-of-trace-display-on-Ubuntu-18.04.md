@@ -1,6 +1,6 @@
 ### Example for Ubuntu 18.04
 
-After build, copy `pyext/build/pysamprof.so` and `trace_writer/pysamprof-server` in folder `~/example`  
+After build, copy `pyext/build/pysamprof.so` and `pyext/build/trace_writer/pysamprof-server` in folder `~/example`  
 ```
 vagrant@ubuntu-bionic:~/example$ tree
 .
